@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Public API Explorer</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="app-title">Public API Explorer</h1>
+    <p class="subtitle">Live data from 5 free public APIs</p>
+
+    <div class="api-grid">
+
+      <!-- JOKE -->
+      <div class="api-card">
+        <div class="card-header">
+          <span class="api-icon">😂</span>
+          <div>
+            <h3>Random Joke</h3>
+            <span class="api-source">JokeAPI</span>
+          </div>
+          <button class="btn-fetch" onclick="fetchJoke()">Fetch</button>
+        </div>
+        <div class="card-body" id="jokeBody">
+          <p class="placeholder">Click Fetch to get a random joke!</p>
+        </div>
+      </div>
+
+      <!-- NASA -->
+      <div class="api-card">
+        <div class="card-header">
+          <span class="api-icon">🚀</span>
+          <div>
+            <h3>NASA Picture of the Day</h3>
+            <span class="api-source">NASA APOD API</span>
+          </div>
+          <button class="btn-fetch" onclick="fetchNASA()">Fetch</button>
+        </div>
+        <div class="card-body" id="nasaBody">
+          <p class="placeholder">Click Fetch to get today's NASA image!</p>
+        </div>
+      </div>
+
+      <!-- CRYPTO -->
+      <div class="api-card">
+        <div class="card-header">
+          <span class="api-icon">₿</span>
+          <div>
+            <h3>Crypto Prices</h3>
+            <span class="api-source">CoinGecko API</span>
+          </div>
+          <button class="btn-fetch" onclick="fetchCrypto()">Fetch</button>
+        </div>
+        <div class="card-body" id="cryptoBody">
+          <p class="placeholder">Click Fetch to get live crypto prices!</p>
+        </div>
+      </div>
+
+      <!-- DOG -->
+      <div class="api-card">
+        <div class="card-header">
+          <span class="api-icon">🐶</span>
+          <div>
+            <h3>Random Dog Image</h3>
+            <span class="api-source">Dog CEO API</span>
+          </div>
+          <button class="btn-fetch" onclick="fetchDog()">Fetch</button>
+        </div>
+        <div class="card-body" id="dogBody">
+          <p class="placeholder">Click Fetch to get a random dog photo!</p>
+        </div>
+      </div>
+
+      <!-- COUNTRY -->
+      <div class="api-card">
+        <div class="card-header">
+          <span class="api-icon">🌍</span>
+          <div>
+            <h3>Country Info</h3>
+            <span class="api-source">RestCountries API</span>
+          </div>
+          <button class="btn-fetch" onclick="fetchCountry()">Fetch</button>
+        </div>
+        <div class="card-body" id="countryBody">
+          <div class="search-row">
+            <input type="text" id="countryInput" placeholder="Enter country name..." value="India"/>
+            <button class="btn-search" onclick="fetchCountry()">Search</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CAT FACT -->
+      <div class="api-card">
+        <div class="card-header">
+          <span class="api-icon">🐱</span>
+          <div>
+            <h3>Random Cat Fact</h3>
+            <span class="api-source">CatFact API</span>
+          </div>
+          <button class="btn-fetch" onclick="fetchCatFact()">Fetch</button>
+        </div>
+        <div class="card-body" id="catBody">
+          <p class="placeholder">Click Fetch to get a cat fact!</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>Day 28 of 120 · Kishalaya Sarangi · NIT Rourkela</footer>
+  <script src="script.js"></script>
+</body>
+</html>
